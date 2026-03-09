@@ -1,0 +1,4 @@
+User-Agent: *
+
+Host: https://aoeyewear.com
+Sitemap: https://aoeyewear.com/sitemap.xml
